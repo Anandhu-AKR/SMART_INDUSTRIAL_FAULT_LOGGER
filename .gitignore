@@ -1,0 +1,47 @@
+# Proteus Simulation Files
+*.pdsprj.bak
+*.pdsprj.lock
+__pycache__/
+*.pyc
+
+# MPLAB X IDE / XC Compiler
+build/
+dist/
+nbproject/
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.hex
+*.elf
+*.asm
+*.lst
+*.map
+
+# IDE Configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+*.lib
+*.obj
+
+# Temporary Files
+*.tmp
+tmp/
+temp/
+
+# Log Files
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
